@@ -1,0 +1,64 @@
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  color: #222;
+  background: #fffaf0;
+}
+.hero {
+  background: #fff url('https://images.unsplash.com/photo-1556740749-887f6717d7e4') no-repeat center/cover;
+  text-align: center;
+  padding: 5rem 2rem;
+  color: #fff;
+}
+.hero-img {
+  width: 200px;
+  margin-bottom: 1rem;
+}
+.hero h1 {
+  font-size: 3rem;
+  margin: 0;
+}
+.hero p {
+  font-size: 1.2rem;
+  margin: 0.5rem 0 2rem;
+}
+.cta {
+  padding: 0.8rem 1.5rem;
+  background: #e63946;
+  color: #fff;
+  border-radius: 5px;
+  text-decoration: none;
+}
+.about, .menu, .contact {
+  padding: 4rem 2rem;
+  text-align: center;
+}
+.about img {
+  width: 100%;
+  max-width: 600px;
+  margin-top: 1rem;
+  border-radius: 8px;
+}
+.menu-items {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 2rem;
+  margin-top: 2rem;
+}
+.item {
+  width: 300px;
+  background: #fff0e5;
+  padding: 1rem;
+  border-radius: 10px;
+}
+.item img {
+  width: 100%;
+  border-radius: 6px;
+}
+footer {
+  background: #222;
+  color: #fff;
+  text-align: center;
+  padding: 1.5rem;
+}
